@@ -1,7 +1,7 @@
-#include <stdio.h>
+#include <cstdio>
 
-int main(){
-  printf("Hello World!"\n);
-  printf("Hello,I'm BoysKai,This is my first project!");
-return 0;
+int main() {
+  std::printf("Hello World!\n");
+  std::printf("Hello, I'm BoysKai. This is my first project!\n");
+  return 0;
 }
